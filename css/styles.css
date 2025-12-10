@@ -1,0 +1,61 @@
+.pixelify-sans- pixel-art-font {
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.cabecera {
+    text-align: center;
+    display:flex;
+    justify-content: space-around;
+    height: 5rem;
+
+}
+#parte1 {
+    display: inline-flex;
+    justify-content: space-around;
+}
+#parte2 {
+    display: inline-flex;
+    justify-content: space-around;
+}
+body {
+    background-color: rgba(19, 19, 19, 0.897);
+}
+
+h1 {
+    text-align: center;
+    font-family: "Pixelify Sans", sans-serif;
+    color: rgb(21, 161, 21);
+    font-size: 5rem;
+}
+h3 {
+    font-family: "Pixelify Sans", sans-serif;
+    color: rgb(21, 161, 21);
+}
+
+.nav-bar {
+    background-image: url(../assets/img/pacman.jpg);
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+.nav-button{
+        a{
+            text-decoration: none;
+            color: rgb(21, 161, 21) ;
+            font-family: Pixelify Sans, sans-serif;
+        }
+    background-color:  rgba(19, 19, 19, 0.897);
+    width: 110px;
+    border-radius: 7px;
+    text-align: center;
+    font-size: larger;
+}
+.nav-button:hover{
+
+    background-color:  rgba(79, 110, 50, 0.897);
+}
